@@ -1,128 +1,155 @@
 /* General Styles */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-}
-
 body {
-  background-color: #f8fafc;
-  color: #333;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    margin: 0;
+    padding: 0;
 }
 
-.container {
-  width: 80%;
-  margin: 0 auto;
+/* Navigation Bar */
+.navbar {
+    background-color: #650000;
+    padding: 15px 0;
 }
 
-h1, h2 {
-  text-align: center;
-  color: #4b5563;
+.navbar-brand {
+    font-size: 24px;
+    color: #ffffff;
 }
 
-p {
-  text-align: center;
-  color: #6b7280;
+.nav-link {
+    color: #ffffff !important;
+    margin-left: 15px;
+    transition: 0.3s;
 }
 
-a {
-  text-decoration: none;
+.nav-link:hover {
+    color: #ffcccc !important;
 }
 
-/* Header Styles */
-.header {
-  background: linear-gradient(to right, #6366f1, #ec4899);
-  padding: 3rem 0;
-  color: white;
+/* Hero Section */
+.hero-section {
+    background-color: #8b0000;
+    color: white;
+    padding: 100px 20px;
 }
 
-.heading {
-  font-size: 3rem;
-  font-weight: bold;
+.hero-section h1 {
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 15px;
 }
 
-.subheading {
-  font-size: 1.2rem;
-  margin-top: 1rem;
+.hero-section h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
 }
 
-.social-links {
-  margin-top: 1.5rem;
+.hero-section p {
+    font-size: 18px;
 }
 
-.social-link {
-  background: white;
-  color: #6366f1;
-  padding: 0.8rem 2rem;
-  margin: 0 1rem;
-  border-radius: 9999px;
-  font-weight: 500;
-  transition: background 0.3s, color 0.3s;
+.hero-section .btn {
+    color: #8b0000;
+    font-weight: bold;
+    padding: 12px 25px;
+    border-radius: 5px;
 }
 
-.social-link:hover {
-  background: #6366f1;
-  color: white;
+.hero-section .btn:hover {
+    background-color: #eeeeee;
+}
+
+/* About Section */
+.about-section {
+    padding: 70px 20px;
+    background-color: #ffffff;
+}
+
+.section-title {
+    color: #8b0000;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.about-section p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 20px;
 }
 
 /* Projects Section */
-.projects {
-  margin: 4rem 0;
+.projects-section {
+    padding: 70px 20px;
+    background-color: #f4f4f4;
 }
 
 .project-card {
-  background-color: #ffffff;
-  padding: 2rem;
-  margin: 1rem;
-  border-radius: 8px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-  transition: transform 0.3s, box-shadow 0.3s;
+    border: none;
+    border-top: 5px solid #8b0000;
+    border-radius: 8px;
+    padding: 15px;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
 .project-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    transform: translateY(-8px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
 }
 
-.btn {
-  display: inline-block;
-  background-color: #6366f1;
-  color: white;
-  padding: 0.8rem 2rem;
-  border-radius: 4px;
-  margin-top: 1rem;
+.project-card .card-title {
+    color: #8b0000;
+    font-weight: bold;
+    margin-bottom: 15px;
 }
 
-.btn:hover {
-  background-color: #ec4899;
+.project-card .card-text {
+    font-size: 15px;
+    line-height: 1.7;
 }
 
-/* Skills Section */
-.skills {
-  margin-top: 4rem;
-  text-align: center;
+.project-card .badge {
+    background-color: #8b0000;
+    color: white;
+    padding: 8px 12px;
+    margin-top: 10px;
 }
 
-.skill-badge {
-  display: inline-block;
-  background-color: #e5e7eb;
-  padding: 0.5rem 1rem;
-  border-radius: 9999px;
-  margin: 0.5rem;
-  font-weight: 500;
-}
-
-.skill-badge:hover {
-  background-color: #6366f1;
-  color: white;
-}
-
-/* Footer Styles */
+/* Footer */
 .footer {
-  background-color: #1f2937;
-  color: white;
-  text-align: center;
-  padding: 2rem 0;
-  margin-top: 4rem;
+    background-color: #650000;
+    color: white;
+    padding: 20px 0;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Responsive Styling */
+@media (max-width: 768px) {
+
+    .hero-section {
+        padding: 70px 15px;
+    }
+
+    .hero-section h1 {
+        font-size: 38px;
+    }
+
+    .hero-section h3 {
+        font-size: 21px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .navbar-nav {
+        text-align: center;
+    }
 }
