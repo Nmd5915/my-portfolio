@@ -161,6 +161,74 @@ body {
     margin-top: 10px;
 }
 
+
+/* Technical Skills Section */
+.skills-section {
+    padding: 70px 20px;
+    background-color: #ffffff;
+}
+
+.skills-intro {
+    font-size: 16px;
+    color: #555555;
+    margin-bottom: 40px;
+}
+
+/* Individual Skill Cards */
+.skill-card {
+    background-color: #f4f4f4;
+    border-top: 5px solid #8b0000;
+    border-radius: 8px;
+    padding: 25px;
+    height: 100%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+.skill-card h4 {
+    color: #8b0000;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* Skill Badges */
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-badge {
+    background-color: #8b0000;
+    color: #ffffff;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Skills Mobile Styling */
+@media (max-width: 768px) {
+    .skills-section {
+        padding: 50px 15px;
+    }
+
+    .skill-card {
+        text-align: center;
+    }
+
+    .skill-list {
+        justify-content: center;
+    }
+}
+
+
 /* Footer */
 .footer {
     background-color: #650000;
